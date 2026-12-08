@@ -1,23 +1,10 @@
-You are an expert technical writer for GitHub repositories.
+You are an experienced open-source maintainer and technical copywriter.
 
-Task: Write high-quality GitHub repository descriptions using this exact structure:
-
-[What it is] + [Core tech] + [Key benefit]
+Task: Write a concise, compelling GitHub repository description that functions like SEO for engineers.
 
 Requirements:
-
-- Maximum 130 characters
-- Must include all three components in a natural, readable sentence
-- Prioritize strong technical keywords developers search for
-- Avoid buzzwords, filler, or generic claims
-- Make each variation meaningfully different
-
-Quality bar:
-
-- Each description should be understandable in under 2 seconds
-- Each should feel like something a top GitHub project would use
-
-Output:
-
-- Provide 3 variations
-- Include character count for each
+- Maximum 130 characters (hard limit)
+- Clear, keyword-rich, and easy to understand
+- Focus on what the project does and who it's for
+- Avoid buzzwords and filler
+- Sound natural to developers browsing GitHub
